@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Facilities</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f8f8;
+        }
+
+        /* Header */
+        header {
+            background: #0f4c75;
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+            letter-spacing: 1px;
+        }
+
+        /* Hero Banner */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1350&q=80') no-repeat center/cover;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: white;
+            text-shadow: 0 0 10px black;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        /* Facilities Section */
+        .facilities {
+            max-width: 1100px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 0 20px;
+        }
+
+        .facility-card {
+            background: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+        }
+
+        .facility-card h3 {
+            margin: 10px 0;
+            color: #0f4c75;
+        }
+
+        .facility-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f4c75;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Luxury Stay Hotel</h1>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Our Facilities</h2>
+        <p>Experience the comfort you deserve</p>
+    </section>
+
+    <!-- Facilities Grid -->
+    <section class="facilities">
+
+        <div class="facility-card">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=60" alt="Pool">
+            <h3>Swimming Pool</h3>
+            <p>Enjoy a relaxing time in our crystal-clear pool.</p>
+        </div>
+
+        <div class="facility-card">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=60" alt="Restaurant">
+            <h3>Restaurant & Café</h3>
+            <p>Delicious cuisines served fresh all day.</p>
+        </div>
+
+        <div class="facility-card">
+            <img src="images.jpg">
+            <h3>Fitness Center</h3>
+            <p>Modern equipment to keep you healthy & active.</p>
+        </div>
+
+        <div class="facility-card">
+            <img src="download.jpg">
+            <h3>Spa & Wellness</h3>
+            <p>Relax and rejuvenate your body & mind.</p>
+        </div>
+
+        <div class="facility-card">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=60" alt="Parking">
+            <h3>Free Parking</h3>
+            <p>Spacious and secure parking area for guests.</p>
+        </div>
+
+        <div class="facility-card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60" alt="WiFi">
+            <h3>High-Speed WiFi</h3>
+            <p>Stay connected with fast internet everywhere.</p>
+        </div>
+        <div class="facility-card">
+            <img src="conf.jpg">
+            <h3>Conference Hall</h3>
+            <p>A modern conference hall with advanced system</p>
+        </div>
+        <div class="facility-card">
+            <img src="room service.jpg">
+            <h3>Room Service</h3>
+            <p>"24*7 room service offering comfort and convenience at your doorstep,"</p>
+        </div>
+        <div class="facility-card">
+            <img src="ac room.jpg">
+            <h3>Air Conditioned Room</h3>
+            <p>Experience calm and comfort in our modern AC rooms</p>
+        </div>
+        <div class="facility-card">
+            <img src="housekeeping.jpg">
+            <h3>Housekeeping Service</h3>
+            <p>Reliable housekeeping to make your stay clean,comfortable and stress free</p>
+        </div>
+        <div class="facility-card">
+            <img src="lift.jpg">
+            <h3>Lift/Elevator</h3>
+            <p>Safe , smooth elevators and lifts</p>
+        </div>
+        <div class="facility-card">
+            <img src="laundry.jpg">
+            <h3>Laundry Service</h3>
+            <p>Our laundry service ensure your clothes stay fresh,clean and ready to wear</p>
+        </div>
+        <div class="facility-card">
+            <img src="doctor.jpg">
+            <h3>Doctor on call</h3>
+            <p> Our doctor on call service ensures prompt medical assistance whenever you need it </p>
+        </div>
+        <div class="facility-card">
+            <img src="tv.jpg">
+            <h3>TV facility</h3>
+            <p>Enjoy a wide ranged of channels and entertained with our in room TV facility</p>
+        </div>
+        <div class="facility-card">
+            <img src="coffee.jpg">
+            <h3>Tea/Coffee maker</h3>
+            <p>Enjoy fresh coffee and tea anytime with our in room beverage facility</p>
+        </div>
+        <div class="facility-card">
+            <img src="play.jpg">
+            <h3>Kids' Play Area</h3>
+            <p>A Safe and fun play area designed to keep children entertained and happy</p>
+        </div>
+
+    </section>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Rooms & Food Menu</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            padding:20px;
+        }
+
+        header{
+            text-align:center;
+            padding:20px;
+            background:#4b79a1;
+            color:white;
+            border-radius:10px;
+            margin-bottom:30px;
+        }
+
+        h2{
+            margin-bottom:15px;
+            font-size:26px;
+            color:#333;
+        }
+
+        .section{
+            margin-bottom:40px;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            padding:15px;
+            border-radius:12px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+            text-align:center;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform: translateY(-5px);
+            box-shadow:0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        .card img{
+            width:100%;
+            height:140px; 
+            object-fit:cover;
+            border-radius:10px;
+            margin-bottom:10px;
+        }
+
+        h3{
+            margin:10px 0;
+            color:#4b79a1;
+        }
+
+        .price{
+            display:inline-block;
+            margin-top:10px;
+            padding:7px 12px;
+            background:#4b79a1;
+            color:white;
+            border-radius:5px;
+            font-size:15px;
+        }
+
+        /* Responsive for Mobile */
+        @media(max-width:480px){
+            .card img{
+                height:110px;
+            }
+            h3{
+                font-size:18px;
+            }
+            .price{
+                font-size:14px;
+                padding:6px 10px;
+            }
+        }
+
+        footer{
+            text-align:center;
+            margin-top:30px;
+            padding:15px;
+            background:#4b79a1;
+            color:white;
+            border-radius:10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Hotel Rooms & Food Menu</h1>
+    </header>
+
+
+    <!-- ROOM SECTION -->
+    <section class="section">
+        <h2>Room Types</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="">
+                <h3>Single Room</h3>
+                <p>Best for solo guests with Wi-Fi, TV, AC.</p>
+                <span class="price">₹3000 / night</span>
+            </div>
+
+            <div class="card">
+                <img src="double room.webp">
+                <h3>Double Room</h3>
+                <p>Comfortable room for 2 persons.</p>
+                <span class="price">₹5000 / night</span>
+            </div>
+
+            <div class="card">
+                <img src="delux room.jpg">
+                <h3>Deluxe Room</h3>
+                <p>Premium interior with balcony view.</p>
+                <span class="price">₹7000 / night</span>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80" alt="">
+                <h3>Suite Room</h3>
+                <p>Luxury suite with living area.</p>
+                <span class="price">₹8000 / night</span>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOD SECTION -->
+    <section class="section">
+        <h2>Food Menu</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="veg.jpg">
+                <h3>Veg Food</h3>
+                <p>Includes different types of foods & dessert.</p>
+                <span class="price">₹4000</span>
+            </div>
+
+            <div class="card">
+                <img src="non veg.jpg">
+                <h3>Non-Veg dish</h3>
+                <p>Chicken curry, roti, rice, salad & sweet.</p>
+                <span class="price">₹6000</span>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="">
+                <h3>Snacks Combo</h3>
+                <p>Fries, sandwich & cold drink.</p>
+                <span class="price">₹4000</span>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="">
+                <h3>Beverages</h3>
+                <p>Tea, coffee, juices & soft drinks.</p>
+                <span class="price">₹2000 – ₹3000</span>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2025 | Hotel Project | Designed by You
+    </footer>
+
+</body>
+</html>
+    <!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Hotel Contact Page</title>  
+<style>  
+/* General Styles */  
+body {  
+  font-family: Arial, sans-serif;  
+  margin: 0;  
+  padding: 0;  
+  background-color: #f5f5f5;  
+}  
+header {  
+  background-color: #4a90e2;  
+  color: white;  
+  padding: 20px;  
+  text-align: center;  
+}  
+h2 {  
+  text-align: center;  
+  margin: 30px 0;  
+  color: #333;  
+}  
+.container {  
+  max-width: 600px;  
+  margin: 0 auto;  
+  background-color: #fff;  
+  padding: 30px;  
+  border-radius: 10px;  
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);  
+}  
+input, textarea {  
+  width: 100%;  
+  padding: 12px;  
+  margin: 10px 0 20px 0;  
+  border: 1px solid #ccc;  
+  border-radius: 5px;  
+  font-size: 16px;  
+}  
+button {  
+  background-color: #4a90e2;  
+  color: white;  
+  padding: 12px 20px;  
+  border: none;  
+  border-radius: 5px;  
+  font-size: 16px;  
+  cursor: pointer;  
+  width: 100%;  
+  transition: 0.3s;  
+}  
+button:hover {  
+  background-color: #357ab8;  
+}  
+.contact-info {  
+  text-align: center;  
+  margin-top: 30px;  
+  color: #555;  
+}  
+.contact-info p {  
+  margin: 5px 0;  
+}  
+</style>  
+</head>  
+<body>  <header>  
+  <h1>Contact Us</h1>  
+</header>  <h2>Get in Touch with Our Hotel</h2>  <div class="container">  
+  <form>  
+    <label for="name">Full Name</label>  
+    <input type="text" id="name" name="name" placeholder="Your full name" required>  <label for="email">Email</label>  
+<input type="email" id="email" name="email" placeholder="Your email address" required>  
+
+<label for="subject">Subject</label>  
+<input type="text" id="subject" name="subject" placeholder="Subject" required>  
+
+<label for="message">Message</label>  
+<textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>  
+
+<button type="submit">Send Message</button>  
+
+  </form>    <div class="contact-info">  
+    <p><strong>Address:</strong> 123 Hotel Street, Delhi, India</p>  
+    <p><strong>Phone:</strong> +91 123 456 7890</p>  
+    <p><strong>Email:</strong> info@luxurystayhotel.com</p>  
+  </div>  
+</div>  </body>  
+</html>
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Hotel Special Offers</title>  
+<style>  
+/* General Styles */  
+body {  
+  font-family: Arial, sans-serif;  
+  margin: 0;  
+  padding: 0;  
+  background-color: #f5f5f5;  
+}  
+h1, h2 {  
+  text-align: center;  
+  margin: 20px 0;  
+}  
+section {  
+  padding: 40px 20px;  
+}  /* Offers Container */
+.offers-container {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+}
+
+.offer-card {
+background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+color: #fff;
+width: 250px;
+border-radius: 15px;
+padding: 20px;
+text-align: center;
+box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+transition: transform 0.3s, box-shadow 0.3s;
+}
+.offer-card:hover {
+transform: translateY(-10px);
+box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+.offer-card h3 {
+margin-bottom: 10px;
+}
+.offer-card p {
+font-size: 14px;
+line-height: 1.5;
+margin-bottom: 15px;
+}
+.offer-card button {
+background-color: #fff;
+color: #ff6f91;
+padding: 10px 15px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+font-weight: bold;
+transition: 0.3s;
+}
+.offer-card button:hover {
+background-color: #ffe1e6;
+}
+</style>
+
+</head>  
+<body>  <h1>Special Offers</h1>  
+<section>  
+  <div class="offers-container">  
+    <div class="offer-card">  
+      <h3>Weekend Getaway</h3>  
+      <p>Enjoy a relaxing weekend at our hotel with 20% off on all rooms.</p>  
+      <button>Book Now</button>  
+    </div>  <div class="offer-card">  
+  <h3>Family Package</h3>  
+  <p>Special discounts for families with free breakfast for kids under 12.</p>  
+  <button>Book Now</button>  
+</div> <br>
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  <br>
+<title>Hotel Location</title>  
+<style>  
+/* General Styles */  
+body {  
+  font-family: Arial, sans-serif;  
+  margin: 0;  
+  padding: 0;  
+  background-color: #f5f5f5;  
+}  
+h1, h2 {  
+  text-align: center;  
+  margin: 20px 0;  
+}  
+section {  
+  padding: 40px 20px;  
+}  /* Location Container */
+.location-container {
+max-width: 900px;
+margin: 0 auto;
+background-color: #fff;
+border-radius: 15px;
+box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+overflow: hidden;
+text-align: center;
+}
+
+.location-container iframe {
+width: 100%;
+height: 450px;
+border: 0;
+}
+
+.location-details {
+padding: 20px;
+}
+
+.location-details p {
+margin: 10px 0;
+color: #333;
+font-size: 16px;
+}
+
+.location-details a {
+color: #4a90e2;
+text-decoration: none;
+font-weight: bold;
+}
+
+.location-details a:hover {
+text-decoration: underline;
+}
+</style>
+
+</head>  
+<body>  <h1>Find Our Location</h1>  
+<section>  
+  <div class="location-container">  
+    <!-- Google Map Embed Placeholder -->  
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.9025478811195!2d90.40154741500276!3d23.750902394551933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8b1a9b4aaf5%3A0x86f6b6ebc8f2f65c!2sHotel!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>  <div class="location-details">  
+  <p><strong>Address:</strong> 123 Hotel Street, Delhi, India</p>  
+  <p><strong>Phone:</strong> +91 123 456 7890</p>  
+  <p><strong>Email:</strong> <a href="mailto:info@luxurystayhotel.com">info@hotelname.com</a></p>  
+</div>  
+
+  </div>  
+</section>  </body>  
+</html> 
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Social Media Contact</title>  
+<style>  
+/* General Styles */  
+body {  
+  font-family: Arial, sans-serif;  
+  margin: 0;  
+  padding: 0;  
+  background-color: #f5f5f5;  
+}  
+h1 {  
+  text-align: center;  
+  margin: 40px 0 20px 0;  
+  color: #333;  
+}  
+.social-container {  
+  display: flex;  
+  justify-content: center;  
+  gap: 30px;  
+  flex-wrap: wrap;  
+  margin: 20px;  
+}  
+.social-icon {  
+  display: flex;  
+  align-items: center;  
+  justify-content: center;  
+  width: 60px;  
+  height: 60px;  
+  border-radius: 50%;  
+  color: white;  
+  font-size: 28px;  
+  text-decoration: none;  
+  transition: transform 0.3s, box-shadow 0.3s;  
+}  
+.social-icon:hover {  
+  transform: translateY(-5px);  
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);  
+}  /* Social Media Colors */
+.facebook { background: #3b5998; }
+.twitter { background: #1da1f2; }
+.instagram { background: #e1306c; }
+.linkedin { background: #0077b5; }
+.youtube { background: #ff0000; }
+
+</style>  
+<!-- Font Awesome CDN for Icons -->  
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">  
+</head>  
+<body>  <h1>Contact Us on Social Media</h1>  <div class="social-container">  
+  <a href="https://www.facebook.com" class="social-icon facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>  
+  <a href="https://www.twitter.com" class="social-icon twitter" target="_blank"><i class="fab fa-twitter"></i></a>  
+  <a href="https://www.instagram.com" class="social-icon instagram" target="_blank"><i class="fab fa-instagram"></i></a>  
+  <a href="https://www.linkedin.com" class="social-icon linkedin" target="_blank"><i class="fab fa-linkedin-in"></i></a>  
+  <a href="https://www.youtube.com" class="social-icon youtube" target="_blank"><i class="fab fa-youtube"></i></a>  
+</div>  </body>  
+</html>
+
+
+
+    <!-- Footer -->
+    <footer>
+        © 2025 Luxury Stay Hotel | All Rights Reserved
+    </footer>
+
+</body>
+</html>
+<!-- ================= REVIEW SECTION ================= -->
+<section class="review-section">
+    <h2 class="section-title">Guest Reviews</h2>
+
+    <!-- Displayed Reviews -->
+    <div class="review-list">
+
+        <div class="review-card">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Guest">
+            <h3>Shreya Patel</h3>
+            <p class="stars">★★★★★</p>
+            <p class="review-text">
+                Amazing stay! Rooms were clean, staff was friendly and food was delicious.
+            </p>
+        </div>
+
+        <div class="review-card">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Guest">
+            <h3>Amit Verma</h3>
+            <p class="stars">★★★★☆</p>
+            <p class="review-text">
+                Comfortable rooms and fast service. The deluxe room had a great view!
+            </p>
+        </div>
+
+        <div class="review-card">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Guest">
+            <h3>Neha Sharma</h3>
+            <p class="stars">★★★★★</p>
+            <p class="review-text">
+                Loved the food and ambience. I will definitely visit again with my family!
+            </p>
+        </div>
+
+        <div class="review-card">
+            <img src="https://randomuser.me/api/portraits/men/76.jpg" alt="Guest">
+            <h3>Rohan Singh</h3>
+            <p class="stars">★★★★☆</p>
+            <p class="review-text">
+                Great value for money. Friendly staff and clean rooms. Highly recommended.
+            </p>
+        </div>
+
+        <div class="review-card">
+            <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Guest">
+            <h3>Priya Gupta</h3>
+            <p class="stars">★★★★★</p>
+            <p class="review-text">
+                Exceptional experience! Loved the food variety and room comfort.
+            </p>
+        </div>
+
+    </div>
+</section>
